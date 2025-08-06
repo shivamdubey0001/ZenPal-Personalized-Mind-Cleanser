@@ -1,0 +1,8 @@
+{
+  "anxious": ["nervous", "worried", "panic", "restless"],
+  "tired": ["sleepy", "drained", "exhausted", "worn out"],
+  "useless": ["worthless", "invisible", "hopeless", "not enough"],
+  "lost": ["confused", "empty", "directionless", "numb"],
+  "angry": ["mad", "furious", "irritated", "tense"],
+  "sad": ["heartbroken", "low", "blue", "tearful"]
+}
